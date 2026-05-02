@@ -1,0 +1,15 @@
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\bin\Debug\net10.0\Modul9_103022400091.exe
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\bin\Debug\net10.0\Modul9_103022400091.deps.json
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\bin\Debug\net10.0\Modul9_103022400091.runtimeconfig.json
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\bin\Debug\net10.0\Modul9_103022400091.dll
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\bin\Debug\net10.0\Modul9_103022400091.pdb
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.GeneratedMSBuildEditorConfig.editorconfig
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.AssemblyInfoInputs.cache
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.AssemblyInfo.cs
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.csproj.CoreCompileInputs.cache
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.sourcelink.json
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.dll
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\refint\Modul9_103022400091.dll
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.pdb
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\Modul9_103022400091.genruntimeconfig.cache
+D:\FairuzHamzahFaizal\Modul9_103022400091\Modul9_103022400091\obj\Debug\net10.0\ref\Modul9_103022400091.dll
